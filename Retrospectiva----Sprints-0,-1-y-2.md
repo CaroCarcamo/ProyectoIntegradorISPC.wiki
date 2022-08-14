@@ -1,3 +1,0 @@
-* **¿Qué salió bien?** La comunicación en general es buena, no han habido conflictos y todos hemos podido colaborar con las tareas que nos asignaron. Buena predisposición de todos para ayudarnos en cosas que no se entendían, la cooperación fue clave para terminar ciertas actividades.
-* **¿Qué podemos mejorar?** La atención hacia el chat grupal para estar al tanto de las novedades y que no se nos desorganice el trabajo.
-* **Plan de acción**: Establecer un horario diario en que todos estemos online en el chat grupal, para ver si hay novedades y charlar al respecto. Buscar compañeros para completar los 10 integrantes (tres abandonaron la carrera) y para que ser menos no nos afecte para la realización de los trabajos.
